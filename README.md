@@ -39,6 +39,7 @@ O código original roda direto na CPU, com uma camada de sistema reimplementada.
 - **God of War III Remastered** - [SpartanPort](https://github.com/FelipePrado0/SpartanPort) - Fork do bloodborne_pc (antes chamado gow3_pc). Launcher, menu no jogo, ícones de botões, ultrawide (beta) e até 240 FPS. `Windows` `Linux (AppImage experimental)` `GPL-2.0` 🟢
 - **Shadow of the Colossus** - [ShadowOfTheColossus-PC](https://github.com/AjncSystem/ShadowOfTheColossus-PC) - Port para Windows (CUSA08809, EU 1.01 recomendada). O jogo já pode ser zerado do início ao fim, com texturas de alta qualidade, modo PS4 Pro, 60 FPS e widescreen. `Windows` `GPL-2.0` 🟢
 - **The Last Guardian** - [tlg_pc](https://github.com/HayatoG/tlg_pc) - Port da versão 1.03, a 30 FPS estáveis (60 FPS e livre experimentais), com SMAA/CAS, mouse e teclado e giroscópio. Testado no Linux; o build para Windows ainda não foi testado em jogo. README em português. `Linux` `Windows (não testado)` `GPL-2.0` 🟢
+- **Bloodborne Lantern Engine** - [bloodborne pc (lantern engine)](https://github.com/Awakenchan/LanternEngine)
 
 ### Xbox One
 
